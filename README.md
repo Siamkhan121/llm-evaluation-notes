@@ -1,5 +1,7 @@
 # LLM Evaluation Notes
 
+![Type: study notes](https://img.shields.io/badge/type-study%20notes-blue.svg) ![Focus: evaluation method](https://img.shields.io/badge/focus-evaluation%20method-purple.svg) [![Last commit](https://img.shields.io/github/last-commit/Siamkhan121/llm-evaluation-notes)](https://github.com/Siamkhan121/llm-evaluation-notes/commits/main)
+
 Notes on how to evaluate large language models carefully, and how
 evaluation can go wrong. No benchmark results are reported here;
 this repo is about method.
@@ -20,3 +22,9 @@ this repo is about method.
 ## Structure
 
 - `notes/` - one evaluation topic per file.
+
+## Related repositories
+
+- [medical-vqa-evaluation-toolkit](https://github.com/Siamkhan121/medical-vqa-evaluation-toolkit) — evaluating vision-language models on medical VQA.
+- [multimodal-ai-notes](https://github.com/Siamkhan121/multimodal-ai-notes) — alignment, fusion, retrieval, and evaluation notes.
+- [computer-vision-basics](https://github.com/Siamkhan121/computer-vision-basics) — classification, detection, and evaluation metrics.
